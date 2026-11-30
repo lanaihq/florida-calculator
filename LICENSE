@@ -1,0 +1,37 @@
+Lanai Commercial License
+
+Copyright (c) 2026-present Ofri Peretz. All rights reserved.
+
+DRAFT, 2026-11-29. Needs professional sign-off (attorney review) before it is
+relied on. The copyright moves to Interlace LLC once it is formed.
+
+This license covers everything in this repository (the "Software"), unless a
+file or directory carries its own license notice.
+
+1. Free uses. You may read, copy, modify and run the Software for:
+   (a) personal, non-commercial use;
+   (b) evaluating it, and developing and testing changes to it, as long as no
+       real consumer's data is collected; and
+   (c) submitting contributions back to this repository.
+
+2. Commercial use needs a license. Any other use requires a signed commercial
+   agreement with the copyright holder. This includes running the Software for,
+   or on behalf of, any business; offering it, or a service built on it, to
+   others; and collecting real consumers' data with it.
+
+3. You may not remove or change this license or the notices that point to it,
+   and you may not sublicense, resell or redistribute the Software, except as
+   copies made for the free uses in section 1 that keep this license.
+
+4. Contributions you submit are licensed to the copyright holder under this
+   license and may be included in commercial agreements.
+
+5. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+A licensee is responsible for its own compliance with consumer-consent,
+telemarketing, privacy, real estate and mortgage licensing laws.
+
+To ask for a commercial license, open an issue in the repository you want to
+use.
