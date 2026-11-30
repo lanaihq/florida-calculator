@@ -1,11 +1,11 @@
 # Intent — lanai.homes landing page
 
-**Status:** approved · **Opened:** 2026-11-29 · **Owner:** `@ofri-peretz` · Accepted by Ofri in chat on 2026-11-29
+**Status:** shipped · **Opened:** 2026-11-29 · **Owner:** `@ofri-peretz` · Accepted by Ofri in chat on 2026-11-29
 ("implement it all"). Umbrella design: [../../design.md](../../design.md).
 
 ## What is wanted
 
-lanai.homes says what Lanai offers: Florida home costs explained, every number cited to its law. It leads to the
+lanai.homes says what Lanai offers: home costs explained, every number cited to its law (lines in [docs/messaging.md](../../../docs/messaging.md)). It leads to the
 calculator, states that Florida is the first state while the product is built, and shows that Lanai is built on our own
 open packages (the Interlace ESLint plugins and UI), each with a link.
 
